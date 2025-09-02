@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>روائع الظل - العروض والتخفيضات</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Cairo', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .hero-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .offers-count {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+        
+        .offers-count span {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+        
+        /* Offers Section */
+        .offers-section {
+            padding: 60px 0;
+            background: #f8f9fa;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .section-header h2 {
+            color: #333;
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+        
+        .section-header p {
+            color: #666;
+            font-size: 1.1rem;
+        }
+        
+        .offers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .offer-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+            position: relative;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .offer-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+        }
+        
+        .offer-image {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+        
+        .offer-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: all 0.4s ease;
+        }
+        
+        .offer-card:hover .offer-image img {
+            transform: scale(1.08);
+        }
+        
+        .discount-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: #e74c3c;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            z-index: 10;
+        }
+        
+        .offer-content {
+            padding: 25px;
+        }
+        
+        .offer-content h3 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            font-weight: bold;
+        }
+        
+        .offer-content p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+        
+        .price-display {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .price-old {
+            color: #666;
+            text-decoration: line-through;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+        
+        .price-new {
+            color: #e74c3c;
+            font-weight: bold;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .savings {
+            background: #e74c3c;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+        
+        .price-unit {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .book-now-btn {
+            display: block;
+            text-align: center;
+            background: #e74c3c;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+        
+        .book-now-btn:hover {
+            background: #c0392b;
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            padding: 60px 0;
+            text-align: center;
+            color: white;
+        }
+        
+        .cta-content h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        
+        .cta-content p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .cta-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .cta-btn.primary {
+            background: white;
+            color: #e74c3c;
+        }
+        
+        .cta-btn.primary:hover {
+            background: #f8f9fa;
+            transform: translateY(-2px);
+        }
+        
+        .cta-btn.secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+        
+        .cta-btn.secondary:hover {
+            background: white;
+            color: #e74c3c;
+            transform: translateY(-2px);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+            
+            .offers-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Include -->
+    <div id="header-container"></div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>عروض وتخفيضات حصرية</h1>
+                    <p>خصومات حصرية على جميع منتجاتنا. أسعار مميزة في الرياض وجدة والدمام.</p>
+                    <div class="offers-count">
+                        <span>إجمالي العروض: 16</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Offers Section -->
+        <section class="offers-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>العروض الحالية</h2>
+                    <p>خصومات وعروض خاصة لفترة محدودة</p>
+                </div>
+                
+                <div class="offers-grid">
+                    <!-- Offer Card 1 -->
+                    <div class="offer-card">
+                        <div class="offer-image">
+                            <img src="products/p1.jpeg" alt="ألواح ساندوتش بانل">
+                        </div>
+                        <div class="discount-badge">خصم 20%</div>
+                        <div class="offer-content">
+                            <h3>أحدث أسعار ألواح ساندوتش بانل في الرياض</h3>
+                            <p>ألواح ساندوتش بانل 2025 في السعودية للمتر المربع، عزل مثالي وجودة عالية مع متانة تدوم لسنوات وتركيب سهل.</p>
+                            
+                            <div class="price-display">
+                                <div class="price-old">ريال 160</div>
+                                <div class="price-new">ريال 128</div>
+                                <div class="savings">توفير ريال 32</div>
+                                <div class="price-unit">للمتر المربع</div>
+                            </div>
+                            
+                            <a href="/Product/sandwich-panels" class="book-now-btn">احجز الآن</a>
+                        </div>
+                    </div>
+
+                    <!-- Offer Card 2 -->
+                    <div class="offer-card">
+                        <div class="offer-image">
+                            <img src="products/p2.jpg" alt="هناجر جاهزة">
+                        </div>
+                        <div class="discount-badge">خصم 20%</div>
+                        <div class="offer-content">
+                            <h3>أحدث أسعار الهناجر الجاهزة في الرياض</h3>
+                            <p>هناجر جاهزة متينة وسريعة التركيب، توفر حماية ومساحة مثالية لمختلف الاستخدامات الصناعية والتجارية.</p>
+                            
+                            <div class="price-display">
+                                <div class="price-old">ريال 300</div>
+                                <div class="price-new">ريال 240</div>
+                                <div class="savings">توفير ريال 60</div>
+                                <div class="price-unit">للمتر المربع</div>
+                            </div>
+                            
+                            <a href="/Product/hangars" class="book-now-btn">احجز الآن</a>
+                        </div>
+                    </div>
+
+                    <!-- Offer Card 3 -->
+                    <div class="offer-card">
+                        <div class="offer-image">
+                            <img src="products/p3.jpeg" alt="مظلات سيارات">
+                        </div>
+                        <div class="discount-badge">خصم 20%</div>
+                        <div class="offer-content">
+                            <h3>أحدث أسعار مظلات السيارات في الرياض</h3>
+                            <p>مظلات سيارات عالية الجودة في الرياض، السعودية 2025، حماية متينة من الشمس والأمطار مع تركيب سريع.</p>
+                            
+                            <div class="price-display">
+                                <div class="price-old">ريال 90</div>
+                                <div class="price-new">ريال 72</div>
+                                <div class="savings">توفير ريال 18</div>
+                                <div class="price-unit">للمتر المربع</div>
+                            </div>
+                            
+                            <a href="/Product/shades" class="book-now-btn">احجز الآن</a>
+                        </div>
+                    </div>
+
+                    <!-- Offer Card 4 -->
+                    <div class="offer-card">
+                        <div class="offer-image">
+                            <img src="products/p4.jpeg" alt="سواتر مجدولة">
+                        </div>
+                        <div class="discount-badge">خصم 20%</div>
+                        <div class="offer-content">
+                            <h3>أحدث أسعار السواتر المجدول في الرياض</h3>
+                            <p>أفضل أسعار السواتر المجدول 2025 في السعودية للمتر المربع، حماية متينة وتصميم عصري مع تركيب سريع.</p>
+                            
+                            <div class="price-display">
+                                <div class="price-old">ريال 110</div>
+                                <div class="price-new">ريال 88</div>
+                                <div class="savings">توفير ريال 22</div>
+                                <div class="price-unit">للمتر المربع</div>
+                            </div>
+                            
+                            <a href="/Product/sawater" class="book-now-btn">احجز الآن</a>
+                        </div>
+                    </div>
+
+                    <!-- Offer Card 5 -->
+                    <div class="offer-card">
+                        <div class="offer-image">
+                            <img src="products/p5.jpg" alt="شبوك">
+                        </div>
+                        <div class="discount-badge">خصم 20%</div>
+                        <div class="offer-content">
+                            <h3>أحدث أسعار الشبوك بالمتر الطولي في الرياض</h3>
+                            <p>أفضل أسعار الشبوك 2025 في السعودية لكل متر طولي، جودة عالية وحماية متينة مع تركيب سريع وسهل.</p>
+                            
+                            <div class="price-display">
+                                <div class="price-old">ريال 60</div>
+                                <div class="price-new">ريال 48</div>
+                                <div class="savings">توفير ريال 12</div>
+                                <div class="price-unit">للمتر المربع</div>
+                            </div>
+                            
+                            <a href="/Product/fence-installation" class="book-now-btn">احجز الآن</a>
+                        </div>
+                    </div>
+
+                    <!-- Offer Card 6 -->
+                    <div class="offer-card">
+                        <div class="offer-image">
+                            <img src="products/placeholder.svg" alt="سواتر شرائح">
+                        </div>
+                        <div class="discount-badge">خصم 20%</div>
+                        <div class="offer-content">
+                            <h3>أحدث أسعار سواتر الشرائح في الرياض</h3>
+                            <p>سواتر شرائح عالية الجودة في السعودية بسعر المتر المربع، تمنح الخصوصية والأناقة مع متانة تدوم طويلاً.</p>
+                            
+                            <div class="price-display">
+                                <div class="price-old">ريال 110</div>
+                                <div class="price-new">ريال 88</div>
+                                <div class="savings">توفير ريال 22</div>
+                                <div class="price-unit">للمتر المربع</div>
+                            </div>
+                            
+                            <a href="/Product/sawater" class="book-now-btn">احجز الآن</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>احصل على عروض خاصة</h2>
+                    <p>تواصل معنا الآن واحصل على عروض حصرية وأسعار مميزة</p>
+                    <div class="cta-buttons">
+                        <a href="/Home/Contact" class="cta-btn primary">اطلب عرض سعر</a>
+                        <a href="tel:+966552216908" class="cta-btn secondary">اتصل الآن</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Include -->
+    <div id="footer-container"></div>
+
+    <script>
+        // Function to load HTML content
+        async function loadHTML(url, containerId) {
+            try {
+                const response = await fetch(url);
+                const html = await response.text();
+                
+                // Extract only the body content
+                const parser = new DOMParser();
+                const doc = parser.parseFromString(html, 'text/html');
+                const bodyContent = doc.body.innerHTML;
+                
+                document.getElementById(containerId).innerHTML = bodyContent;
+            } catch (error) {
+                console.error('Error loading HTML:', error);
+            }
+        }
+
+        // Load header and footer when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            loadHTML('header.html', 'header-container');
+            loadHTML('footer.html', 'footer-container');
+        });
+    </script>
+</body>
+</html>

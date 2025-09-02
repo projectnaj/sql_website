@@ -1,0 +1,55 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>aspnet-StarterProject-64275406-2f45-462f-861f-f60ec2dddbd7</UserSecretsId>
+	  <AspNetCoreHostingModel>OutOfProcess</AspNetCoreHostingModel>
+  </PropertyGroup>	
+
+	<ItemGroup>
+    <Compile Remove="ClientApp\**" />
+    <Compile Remove="online\**" />
+    <Content Remove="ClientApp\**" />
+    <Content Remove="online\**" />
+    <EmbeddedResource Remove="ClientApp\**" />
+    <EmbeddedResource Remove="online\**" />
+    <None Remove="ClientApp\**" />
+    <None Remove="online\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Remove="wwwroot\contact.html" />
+    <Content Remove="wwwroot\favicon.ico" />
+    <Content Remove="wwwroot\guidelines.html" />
+    <Content Remove="wwwroot\hangars-installation.html" />
+    <Content Remove="wwwroot\haraj-panels.html" />
+    <Content Remove="wwwroot\index.html" />
+    <Content Remove="wwwroot\jeps-pord.html" />
+    <Content Remove="wwwroot\metal-sawater.html" />
+    <Content Remove="wwwroot\metal-stairs.html" />
+    <Content Remove="wwwroot\panel-shades.html" />
+    <Content Remove="wwwroot\prefabricated-rooms.html" />
+    <Content Remove="wwwroot\sandwich-panel.html" />
+    <Content Remove="wwwroot\shades-installation.html" />
+    <Content Remove="wwwroot\shbok.html" />
+    <Content Remove="wwwroot\wood-alternative-sawater.html" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AspNetStatic" Version="0.26.4" />
+    <PackageReference Include="Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore" Version="8.0.11" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="8.0.11" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.UI" Version="8.0.11" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="8.0.11" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.8" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.8">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="8.0.7" />
+    <PackageReference Include="Westwind.AspNetCore.LiveReload" Version="0.5.2" />
+  </ItemGroup>	
+
+</Project>
